@@ -374,6 +374,7 @@ button {
 
 .publication-abstract p {
   margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .contact-copy {

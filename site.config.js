@@ -36,13 +36,29 @@ window.siteConfig = {
 
   publications: [
     {
+      badge: "NeurIPS",
+      year: "2026",
+      title: "Can LLMs Reliably Grade Olympiad Proofs? A Controlled Study of Mathematical Verification with LLMs",
+      authors: "Azim Ospanov, Zijin Feng, Ding Ding, Chengwu Liu, Haoli Bai, Jiacheng Sun, Lifeng Shang, Farzan Farnia",
+      venue: "In the Conference on Neural Information Processing Systems, 2026.",
+      note: "Accepted at NeurIPS 2026 (Poster)",
+      abstract: "Large Language Models (LLMs) have made remarkable progress on solving competition-level mathematics, yet their ability to verify natural-language mathematical proofs remains relatively underexplored. This gap is especially pronounced for Olympiad-level proofs, which require meticulous assessment of each claim in a long reasoning chain. Current proof verification thus primarily relies on expert inspection, which is costly to scale. In this paper, we present a systematic study of LLM-based verification in this setting. Specifically, we introduce a human-curated dataset of USAMO 2025 candidate solutions with expert grading, and conduct a broad evaluation of existing LLM verifiers across frontier models. We also propose TROJAN, an iterative self-critique pipeline for generating high-fidelity adversarial proofs at scale. Our comprehensive evaluation covers 20 models spanning seven metrics, two prompt styles, three inference methods, and three prompt templates, showing that state-of-the-art models still leave considerable room for improvement. To narrow this gap, we propose MABGrader, a Multi-Armed Bandit framework that reframes grading as arm selection over the discrete score space. MABGrader outperforms the SOTA ProofGrader by 26.4% in Quadratic Weighted Kappa and reduces grading error by 14%. Code and dataset are available at https://github.com/aziksh-ospanov/TROJAN.",
+      links: [
+        { label: "PDF", href: "https://arxiv.org/pdf/2610.36767" },
+        { label: "Code", href: "https://github.com/aziksh-ospanov/TROJAN" }
+      ]
+    },
+    {
       badge: "EMNLP",
       year: "2026",
       title: "Less Uniform Discrete Diffusion is More Powerful and Scalable",
       authors: "Kaibo Wang*, Ding Ding*, Fangyu Ding, Zijin Feng, Han Shi, Haoli Bai, Jiacheng Sun, Yang Xiang",
       venue: "In the Conference on Empirical Methods in Natural Language Processing, 2026.",
       note: "Accepted at EMNLP 2026 Main Conference",
-      abstract: "Although uniform diffusion language models (UDLMs) represent a promising diffusion paradigm, scaling them remains challenging. We identify the core obstacle as an over-uniform training objective and condition-target confusion during sampling. To address these, we propose Less Uniform Diffusion (LUDI), a novel UDLM framework. Specifically, we (i) introduce a less uniform loss that directs each reverse transition toward the clean token, and (ii) equip the model with per-token time embeddings that supply token-level corruption hints, enabling confidence-based few-step sampling. Experiments across scales show that LUDI yields cleaner supervision and improves few-step generation. We further continue-train a 7B autoregressive model into LUDI-7B, resulting in the first UDLM capable of complex reasoning. It achieves 3 $\\times$ speedup over AR decoding and a competitive performance compared with masked diffusion baselines, revealing that the full potential of UDLMs for complex generation remains to be unlocked."
+      abstract: "Although uniform diffusion language models (UDLMs) represent a promising diffusion paradigm, scaling them remains challenging. We identify the core obstacle as an over-uniform training objective and condition-target confusion during sampling. To address these, we propose Less Uniform Diffusion (LUDI), a novel UDLM framework. Specifically, we (i) introduce a less uniform loss that directs each reverse transition toward the clean token, and (ii) equip the model with per-token time embeddings that supply token-level corruption hints, enabling confidence-based few-step sampling. Experiments across scales show that LUDI yields cleaner supervision and improves few-step generation. We further continue-train a 7B autoregressive model into LUDI-7B, resulting in a UDLM capable of complex reasoning. It achieves a 3-token-per-step speedup over AR decoding and competitive performance compared with masked diffusion baselines, revealing that the full potential of UDLMs for complex generation remains to be unlocked.",
+      links: [
+        { label: "PDF", href: "https://arxiv.org/pdf/2609.35817" }
+      ]
     },
     {
       badge: "ICML",

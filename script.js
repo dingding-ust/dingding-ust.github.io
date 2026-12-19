@@ -68,7 +68,7 @@ function escapeHtml(value) {
 }
 
 function highlightSelf(authors) {
-  return authors.replace(/Ding Ding\*/g, "<strong>Ding Ding*</strong>");
+  return escapeHtml(authors).replace(/\bDing Ding\b\*?/g, "<strong>$&</strong>");
 }
 
 function renderProfile() {
