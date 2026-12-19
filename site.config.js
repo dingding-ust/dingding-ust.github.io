@@ -15,7 +15,7 @@ window.siteConfig = {
     scholar: "https://scholar.google.com/citations?hl=en&user=lpwzbQYAAAAJ&view_op=list_works",
     linkedin: "https://www.linkedin.com/in/ding-ding-244b32324/",
     cv: "",
-    photo: "./assets/photo.png",
+    photo: "./assets/tree.jpg",
     summary: [
       "My research interests lie in generative models, especially diffusion language models."
     ]
